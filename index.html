@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Дарья Лыгина — видеомонтажёр и моушн-дизайнер. Рекламный монтаж, анимация и мобильные креативы.">
+  <title>Дарья Лыгина — монтаж и моушн-дизайн</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="#home">Дарья Лыгина</a>
+    <nav aria-label="Разделы сайта">
+      <a href="#work">Работы</a>
+      <a href="#about">Обо мне</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="wrap hero" aria-labelledby="headline">
+      <div>
+        <h1 id="headline">Видеомонтаж<br>и <em>моушн-дизайн</em></h1>
+        <p>Монтирую и анимирую рекламные ролики для брендов, приложений и игр.</p>
+        <a class="button" href="#work">Смотреть работы <span aria-hidden="true">↓</span></a>
+      </div>
+      <img class="portrait" src="media/daria-portrait.jpg" alt="Дарья Лыгина">
+    </section>
+    <section id="work" class="wrap section" aria-labelledby="work-title">
+      <h2 id="work-title">Избранные работы</h2>
+      <section class="work-block sber-block" aria-labelledby="sber-title">
+        <h3 id="sber-title">Сбер</h3>
+        <div id="sber-projects" class="projects"></div>
+      </section>
+      <section class="work-block yandex-block" aria-labelledby="yandex-title">
+        <h3 id="yandex-title">Яндекс Путешествия</h3>
+        <div id="yandex-projects" class="projects projects-pair"></div>
+      </section>
+      <section class="work-block gameplay-block" aria-labelledby="gameplay-title">
+        <h3 id="gameplay-title">Геймплей</h3>
+        <div id="gameplay-projects" class="projects projects-pair"></div>
+      </section>
+      <div id="projects" class="projects"></div>
+      <section class="work-block ai-block" aria-labelledby="ai-title">
+        <h3 id="ai-title">AI-истории</h3>
+        <p>Генерация статичных кадров и раскадровка в Nano Banana Pro, анимация в Kling 4.0, сборка и монтаж.</p>
+        <div id="ai-projects" class="projects"></div>
+      </section>
+      <noscript><p>Для отображения работ включите JavaScript.</p></noscript>
+    </section>
+    <section id="about" class="wrap section split">
+      <h2>Обо мне</h2>
+      <div><p>Я Дарья Лыгина. Работаю монтажёром и моушн-дизайнером в компании, которая производит мобильную рекламу.</p>
+      <p>Семь лет руководила рекламными проектами и продюсировала их. Училась режиссуре в школе «Свободное кино».</p>
+        <section class="education" aria-labelledby="education-title">
+          <h3 id="education-title">Обучение</h3>
+          <ul>
+            <li>
+              <a href="media/certificate-svobodnoe-kino.png" target="_blank" rel="noopener">Сертификат Свободного кино <span aria-hidden="true">↗</span></a>
+              <span>Монтаж видео</span>
+            </li>
+            <li>
+              <a href="media/diploma-basistaya-rec.png" target="_blank" rel="noopener">Диплом basistaya x rec <span aria-hidden="true">↗</span></a>
+              <span>Креативный видеомонтаж</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="wrap section split">
+    <h2>На связи</h2>
+    <div class="contacts">
+      <a href="https://t.me/darialygina">Telegram ↗</a>
+      <a href="mailto:darialygina@mail.ru">darialygina@mail.ru ↗</a>
+    </div>
+  </footer>
+</body>
+</html>
